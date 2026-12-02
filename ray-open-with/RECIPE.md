@@ -1,8 +1,8 @@
-# Open With
+# Ray Open With
 
 A small dialog (`cmd-o`) that opens a path in the app you pick: the focused terminal's folder by default, or any path you type or choose with the system file picker.
 
-![Open With](preview.png)
+![Ray Open With](preview.png)
 
 ## What you see
 
@@ -18,14 +18,14 @@ A small dialog (`cmd-o`) that opens a path in the app you pick: the focused term
 - The folder icon calls `pickFiles()` and puts the chosen path in the field; cancelling leaves the field as it was. While the picker is open the icon turns accent-colored and clicking it again does nothing.
 - Opening runs `open -a <app> <path>` on this computer and closes the dialog; a failure shows an error toast.
 - Drag a handle to reorder the list; the order is kept.
-- "+ Add app" opens macOS's app chooser, reads the app's icon from its bundle (`defaults` on `Info.plist`, `sips` to PNG, saved under `open-with/icons` in the Herdr home) and appends it, or replaces the entry with the same app. × removes an entry and its imported icon. "Reset" brings back the defaults (Cursor, VS Code, Preview, as letter tiles).
-- The list is stored as shared state `open-with.apps`.
+- "+ Add app" opens macOS's app chooser, reads the app's icon from its bundle (`defaults` on `Info.plist`, `sips` to PNG, saved under `ray-open-with/icons` in the Herdr home) and appends it, or replaces the entry with the same app. × removes an entry and its imported icon. "Reset" brings back the defaults (Cursor, VS Code, Preview, as letter tiles).
+- The list is stored as shared state `ray-open-with.apps`.
 
 ## Built from
 
-- `mods/open-with/main.js` (the view), `apps.js` (defaults and pure list functions), `path.js` (path math), `rows.js` (one app row), `store.js` (saving the list, adding an app), `folder.svg` (the field's icon), `mod.json` (`place: "none"`, an overlay 460px wide, focusable).
+- `mods/ray-open-with/main.js` (the view), `apps.js` (defaults and pure list functions), `path.js` (path math), `rows.js` (one app row), `store.js` (saving the list, adding an app), `folder.svg` (the field's icon), `mod.json` (`place: "none"`, an overlay 460px wide, focusable).
 - Calls: `exec` (`open`, `osascript`, `defaults`, `sips`, `mkdir`, `rm`), `pickFiles`, `focused`, `home`, `appHome`, `props`, `closeOverlay`, `notify`, `nextCommand`, `shared`/`setShared`, `theme`.
-- `keys.json`: the global `cmd-o` → `mod.open:open-with`, and `cmd-1`…`cmd-9` while the dialog is open → `open-with.open1`…`open-with.open9`.
+- `keys.json`: the global `cmd-o` → `mod.open:ray-open-with`, and `cmd-1`…`cmd-9` while the dialog is open → `ray-open-with.open1`…`ray-open-with.open9`.
 
 ## Watch out
 

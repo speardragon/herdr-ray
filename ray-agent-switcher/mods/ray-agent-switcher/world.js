@@ -4,7 +4,7 @@ import { agents, spaces, panes, focused, shared, setShared } from "herdr";
 import { agentName } from "./agent-name.js";
 import { pushRecent, sameList } from "./order.js";
 
-export const RECENT_KEY = "my-agent-switcher.recent";
+export const RECENT_KEY = "ray-agent-switcher.recent";
 const SPACE_COLORS_KEY = "space.colors";
 const SPACE_LOGOS_KEY = "space.logos";
 const DEFAULT_SPACE_COLOR = "ansi6";

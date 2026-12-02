@@ -16,9 +16,9 @@ Layouts and mods for the [Herdr](https://herdr.dev) app. Each folder is one entr
 | [`ray-changes`](ray-changes) | Mod: the Changes panel in VS Code's Source Control look, with a commit graph, each commit's files and diffs in a dialog (uses `ray-files`' icons) | `herdr.dev/mods/speardragon/ray-changes` |
 | [`ray-sessions`](ray-sessions) | Mod: past Claude Code and Codex sessions in this folder, resumed in a new tab | `herdr.dev/mods/speardragon/ray-sessions` |
 | [`agent-revive`](agent-revive) | Mod (status-bar block): when herdr-core loses your terminals, a button to resume each Claude Code session in the same terminal | `herdr.dev/mods/speardragon/agent-revive` |
-| [`open-with`](open-with) | Mod: `cmd-o` opens the terminal's folder or a path (typed, or chosen with the file picker) in the app you pick | `herdr.dev/mods/speardragon/open-with` |
-| [`my-agent-switcher`](my-agent-switcher) | Mod: `ctrl-tab` switches agents like an app switcher, most recently used first, grouped by space | `herdr.dev/mods/speardragon/my-agent-switcher` |
+| [`ray-open-with`](ray-open-with) | Mod: `cmd-o` opens the terminal's folder or a path (typed, or chosen with the file picker) in the app you pick | `herdr.dev/mods/speardragon/ray-open-with` |
+| [`ray-agent-switcher`](ray-agent-switcher) | Mod: `ctrl-tab` switches agents like an app switcher, most recently used first, grouped by space | `herdr.dev/mods/speardragon/ray-agent-switcher` |
 
 Each folder has a `RECIPE.md`: the brief an agent can build the entry from with an empty folder. Your agent reads every file before it adds one; these mods run programs (`gh`, `git`, `hc`, `curl`) and read your agents' own session files, as each recipe says.
 
-The pictures (`preview.png`) are drawn with made-up data, except `open-with`'s, which is a screenshot. The people in them are [DiceBear Notionists](https://www.dicebear.com/styles/notionists/) avatars (CC0 1.0). The file icons in `ray-files` (also used by `ray-changes`) are from [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) (MIT; its license is in `mods/ray-files/icons/LICENSE`).
+The pictures (`preview.png`) are drawn with made-up data, except `ray-open-with`'s, which is a screenshot. The people in them are [DiceBear Notionists](https://www.dicebear.com/styles/notionists/) avatars (CC0 1.0). The file icons in `ray-files` (also used by `ray-changes`) are from [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) (MIT; its license is in `mods/ray-files/icons/LICENSE`).

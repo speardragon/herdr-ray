@@ -1,0 +1,14 @@
+{
+  "global": { "cmd-o": "mod.open:ray-open-with" },
+  "mod:ray-open-with": {
+    "cmd-1": "ray-open-with.open1",
+    "cmd-2": "ray-open-with.open2",
+    "cmd-3": "ray-open-with.open3",
+    "cmd-4": "ray-open-with.open4",
+    "cmd-5": "ray-open-with.open5",
+    "cmd-6": "ray-open-with.open6",
+    "cmd-7": "ray-open-with.open7",
+    "cmd-8": "ray-open-with.open8",
+    "cmd-9": "ray-open-with.open9"
+  }
+}

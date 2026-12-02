@@ -1,12 +1,12 @@
-// Saving the app list (shared "open-with.apps") and adding an app: picking it, importing its icon.
+// Saving the app list (shared "ray-open-with.apps") and adding an app: picking it, importing its icon.
 // Adding runs osascript (app chooser), defaults (reads Info.plist) and sips
-// (icon to PNG) on this computer; icons go in open-with/icons under the Herdr home.
+// (icon to PNG) on this computer; icons go in ray-open-with/icons under the Herdr home.
 
 import { appHome, exec, shared, setShared } from "herdr";
 import { DEFAULT_APPS, sanitizeApps, appNameFromPath, icnsFileName } from "./apps.js";
 
-const KEY = "open-with.apps";
-const ICON_FOLDER = "open-with/icons";
+const KEY = "ray-open-with.apps";
+const ICON_FOLDER = "ray-open-with/icons";
 const ICON_SIDE = 128;
 const CHOOSE_TIMEOUT_MS = 300_000;
 const TOOL_TIMEOUT_MS = 30_000;

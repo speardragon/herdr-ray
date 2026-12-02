@@ -1,0 +1,10 @@
+{
+  "global": {
+    "ctrl-tab": "mod.open:ray-agent-switcher",
+    "ctrl-shift-tab": "mod.open:ray-agent-switcher"
+  },
+  "mod:ray-agent-switcher": {
+    "ctrl-tab": "ray-agent-switcher.next",
+    "ctrl-shift-tab": "ray-agent-switcher.prev"
+  }
+}

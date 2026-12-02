@@ -1,9 +1,9 @@
 // Open With...: opens a path in the app you pick (cmd-o). With the field empty it
 // opens where it was triggered (the focused terminal's folder), and a digit key
 // opens that numbered app at once. After typing a path: ↑/↓ then Enter, cmd-digit
-// (keys.json "mod:open-with"), or a click. Esc closes.
+// (keys.json "mod:ray-open-with"), or a click. Esc closes.
 // Drag the handle (⋮⋮) to reorder the list, "+ Add app" registers one, × removes it
-// (shared "open-with.apps"). Opening runs `open -a <app> <path>` on this computer.
+// (shared "ray-open-with.apps"). Opening runs `open -a <app> <path>` on this computer.
 // The folder icon in the field fills the path from the system file picker (pickFiles).
 
 import { View, div, svg } from "gpui-kit";
@@ -203,7 +203,7 @@ export default class OpenWith extends View {
       dragOver: (index, cx) => this.dragOver(index, cx),
       drop: (index, cx) => this.drop(index, cx),
     };
-    return v_flex().id("open-with").track_focus(this.handle).on_key_down((event, cx) => this.onKey(event, cx))
+    return v_flex().id("ray-open-with").track_focus(this.handle).on_key_down((event, cx) => this.onKey(event, cx))
       .on_mouse_up("left", (_e, cx) => this.cancelDrag(cx))
       .w_full().p(16).bg(t.popover).text_color(t.foreground)
       .child(h_flex().items_center()
@@ -221,7 +221,7 @@ export default class OpenWith extends View {
             .hover((s) => s.bg(t.hover))
             .tooltip("Choose a file")
             .on_click((_e, cx) => this.pick(cx))
-            .child(svg("mods/open-with/folder.svg").size(15).flex_none().text_color(picking ? t.accent : t.muted))))
+            .child(svg("mods/ray-open-with/folder.svg").size(15).flex_none().text_color(picking ? t.accent : t.muted))))
         .child(h_flex().id("ow-strip").h(36).px(12).flex_none().items_center().rounded(9).border_1().border_color(t.input)
           .bg(t.raised).text_size(12.5).font_medium().cursor_pointer()
           .text_color(/\s/.test(text) ? t.foreground : t.dim)

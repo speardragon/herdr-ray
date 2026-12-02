@@ -1,8 +1,8 @@
 // Agent switcher: the agents of every space and machine, grouped by space.
 // Spaces are in most-recently-used order, and so are the agents in them. It opens
 // with the agent you were in before selected. Hold Ctrl and press Tab / Shift+Tab
-// to move (keys.json "mod:my-agent-switcher"); letting go of Ctrl (or Cmd) switches.
-// Enter and a click switch too, Esc closes. The recent order is shared "my-agent-switcher.recent".
+// to move (keys.json "mod:ray-agent-switcher"); letting go of Ctrl (or Cmd) switches.
+// Enter and a click switch too, Esc closes. The recent order is shared "ray-agent-switcher.recent".
 
 import { View, div } from "gpui-kit";
 import { v_flex } from "gpui-base";
@@ -109,7 +109,7 @@ export default class AgentSwitcher extends View {
     const at = lines.findIndex((l) => l.kind === "row" && l.agent.address === selected);
     const { start, end } = visibleRange(lines, at, this.state.height - PADDING * 2);
 
-    return v_flex().id("my-agent-switcher").track_focus(this.handle).size_full().p(PADDING).gap(LINE_GAP)
+    return v_flex().id("ray-agent-switcher").track_focus(this.handle).size_full().p(PADDING).gap(LINE_GAP)
       .bg(t.popover).text_size(13).overflow_hidden()
       .on_size_change((size, cx) => {
         if (size.height === this.state.height) return;
