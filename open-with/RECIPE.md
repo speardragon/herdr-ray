@@ -2,6 +2,8 @@
 
 A small dialog (`cmd-o`) that opens a path in the app you pick: the focused terminal's folder by default, or any path you type or choose with the system file picker.
 
+![Open With](preview.png)
+
 ## What you see
 
 - A dialog, 460px wide: a header ("Open With..." and an "Esc" hint).

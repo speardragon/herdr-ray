@@ -1,0 +1,10 @@
+{
+  "global": {
+    "ctrl-tab": "mod.open:my-agent-switcher",
+    "ctrl-shift-tab": "mod.open:my-agent-switcher"
+  },
+  "mod:my-agent-switcher": {
+    "ctrl-tab": "my-agent-switcher.next",
+    "ctrl-shift-tab": "my-agent-switcher.prev"
+  }
+}
