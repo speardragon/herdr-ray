@@ -16,6 +16,7 @@ Layouts and mods for the [Herdr](https://herdr.dev) app. Each folder is one entr
 | [`ray-changes`](ray-changes) | Mod: the Changes panel in VS Code's Source Control look, with a commit graph, each commit's files and diffs in a dialog (uses `ray-files`' icons) | `herdr.dev/mods/speardragon/ray-changes` |
 | [`ray-sessions`](ray-sessions) | Mod: past Claude Code and Codex sessions in this folder, resumed in a new tab | `herdr.dev/mods/speardragon/ray-sessions` |
 | [`agent-revive`](agent-revive) | Mod (status-bar block): when herdr-core loses your terminals, a button to resume each Claude Code session in the same terminal | `herdr.dev/mods/speardragon/agent-revive` |
+| [`open-with`](open-with) | Mod: `cmd-o` opens the terminal's folder or a path (typed, or chosen with the file picker) in the app you pick | `herdr.dev/mods/speardragon/open-with` |
 
 Each folder has a `RECIPE.md`: the brief an agent can build the entry from with an empty folder. Your agent reads every file before it adds one; these mods run programs (`gh`, `git`, `hc`, `curl`) and read your agents' own session files, as each recipe says.
 
