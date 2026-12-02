@@ -2,6 +2,8 @@
 
 A `ctrl-tab` switcher for agents, in the style of an app switcher: hold Ctrl, tap Tab to walk through your agents (most recently used first), let go to jump to the one you stopped on.
 
+![Ray Agent Switcher](preview.png)
+
 ## What you see
 
 - A dialog, 460px wide and 420px tall, with a 6px padding and the popup background.
